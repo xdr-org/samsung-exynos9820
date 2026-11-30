@@ -1,7 +1,7 @@
 
 name: Build
 
-on: [pull_request]
+on: [push]
 
 env:
   TOOLCHAIN: cruel
