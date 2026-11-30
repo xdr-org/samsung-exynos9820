@@ -1,7 +1,11 @@
+
 name: Build
 
-on: [push]
-
+on:
+  push:
+    branches: [ "cruel-HVJ5-v5.3" ]
+  pull_request:
+    branches: [ "cruel-HVJ5-v5.3" ]
 env:
   TOOLCHAIN: system-gcc
   INSTALLER: yes
